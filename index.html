@@ -52,3 +52,578 @@
   <header class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur border-b border-white/10 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <a href="#top" class="flex items-center gap-3 shrink-0">
+        <div class="w-9 h-9 rounded-lg bg-gold-500 text-navy-950 font-extrabold flex items-center justify-center text-lg shadow">
+          م
+        </div>
+        <div class="leading-tight">
+          <span class="block font-extrabold text-base tracking-tight" data-i18n="brandName">مسار | Masar</span>
+          <span class="block text-[11px] text-slate-300" data-i18n="brandTag">بوابتك للمنح والدراسة بالخارج</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a href="#scholarships" class="hover:text-gold-400 transition" data-i18n="navScholarships">المنح الدراسية</a>
+        <a href="#checker" class="hover:text-gold-400 transition" data-i18n="navChecker">فاحص الجاهزية</a>
+        <a href="#roadmap" class="hover:text-gold-400 transition" data-i18n="navRoadmap">خارطة التقديم</a>
+        <a href="#safety" class="hover:text-gold-400 transition" data-i18n="navSafety">تنبيه الأمان</a>
+      </nav>
+
+      <button
+        id="langToggle"
+        type="button"
+        class="px-3.5 py-1.5 rounded-lg border border-gold-400/50 text-gold-400 hover:bg-gold-500 hover:text-navy-950 text-xs sm:text-sm font-bold transition cursor-pointer"
+      >
+        English
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero-bg text-white py-16 sm:py-24 border-b border-navy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-gold-400/40 text-gold-400 text-xs sm:text-sm font-semibold" data-i18n="heroBadge">
+          منصة عربية مجانية لتوجيه الطلاب نحو أفضل المنح الدولية
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight" data-i18n="heroTitle">
+          اطرق أبواب الجامعات العالمية بثقة ووضوح
+        </h1>
+        <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="heroSubtitle">
+          اكتشف منحًا ممولة بالكامل، قارن متطلبات القبول، اختبر جاهزيتك الأكاديمية، وتجنب وسطاء المنح الوهميين بخطوات منظمة باللغتين العربية والإنجليزية.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#scholarships" class="px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base transition shadow-lg" data-i18n="ctaExplore">
+            استكشف المنح الآن
+          </a>
+          <a href="#checker" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base transition" data-i18n="ctaCheck">
+            افحص أهليتك
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-white/10 border border-white/15 p-5 backdrop-blur">
+          <div class="text-3xl font-extrabold text-gold-400" id="statCount">6</div>
+          <div class="text-sm text-slate-200 mt-1" data-i18n="statPrograms">برامج ومنح نموذجية</div>
+        </div>
+        <div class="rounded-2xl bg-white/10 border border-white/15 p-5 backdrop-blur">
+          <div class="text-3xl font-extrabold text-gold-400">100%</div>
+          <div class="text-sm text-slate-200 mt-1" data-i18n="statFree">وصول مجاني للطلاب</div>
+        </div>
+        <div class="rounded-2xl bg-white/10 border border-white/15 p-5 backdrop-blur">
+          <div class="text-3xl font-extrabold text-gold-400">AR / EN</div>
+          <div class="text-sm text-slate-200 mt-1" data-i18n="statBilingual">دعم كامل للاتجاهين</div>
+        </div>
+        <div class="rounded-2xl bg-white/10 border border-white/15 p-5 backdrop-blur">
+          <div class="text-3xl font-extrabold text-gold-400">5</div>
+          <div class="text-sm text-slate-200 mt-1" data-i18n="statSteps">مراحل واضحة للتقديم</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scholarship Finder -->
+  <section id="scholarships" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-950" data-i18n="finderTitle">مستكشف المنح الدراسية</h2>
+        <p class="text-slate-600 mt-1 text-sm sm:text-base" data-i18n="finderSubtitle">
+          ابحث بالاسم أو الدولة، ثم راجع المواعيد والروابط الرسمية قبل التقديم.
+        </p>
+      </div>
+      <span id="resultsBadge" class="text-xs sm:text-sm font-semibold text-navy-800 bg-slate-200/80 px-3.5 py-1.5 rounded-full self-start md:self-auto"></span>
+    </div>
+
+    <!-- Filters -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm mb-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      <input
+        id="searchInput"
+        type="text"
+        class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy-800"
+        placeholder="ابحث عن منحة أو دولة..."
+      />
+      <select id="regionFilter" class="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-800">
+        <option value="all" data-i18n="allRegions">كل الوجهات</option>
+        <option value="europe" data-i18n="regionEurope">أوروبا</option>
+        <option value="north-america" data-i18n="regionNA">أمريكا الشمالية</option>
+        <option value="asia" data-i18n="regionAsia">آسيا</option>
+      </select>
+      <select id="degreeFilter" class="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-800">
+        <option value="all" data-i18n="allDegrees">كل المراحل</option>
+        <option value="Bachelor" data-i18n="degBachelor">بكالوريوس</option>
+        <option value="Master" data-i18n="degMaster">ماجستير</option>
+        <option value="PhD" data-i18n="degPhD">دكتوراه</option>
+      </select>
+      <select id="fundingFilter" class="rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-800">
+        <option value="all" data-i18n="allFunding">كل أنواع التمويل</option>
+        <option value="Full" data-i18n="fundFull">تمويل كامل</option>
+        <option value="Partial" data-i18n="fundPartial">تمويل جزئي</option>
+      </select>
+    </div>
+
+    <!-- Cards Grid -->
+    <div id="scholarshipGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Eligibility Checker -->
+  <section id="checker" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-950" data-i18n="checkerTitle">فاحص الجاهزية والأهلية</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="checkerSubtitle">
+          أدخل بياناتك التقريبية للحصول على تقييم مبدئي وخطة تحسين سريعة.
+        </p>
+      </div>
+
+      <form id="checkerForm" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 grid sm:grid-cols-3 gap-5">
+        <div>
+          <label class="block text-sm font-bold text-navy-900 mb-1.5" for="gpaInput" data-i18n="lblGpa">المعدل التراكمي (%)</label>
+          <input id="gpaInput" type="number" min="50" max="100" step="0.5" value="85" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm" required />
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-navy-900 mb-1.5" for="langLevel" data-i18n="lblLang">مستوى اللغة (IELTS / TOEFL)</label>
+          <select id="langLevel" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm">
+            <option value="none" data-i18n="langNone">لا يوجد بعد</option>
+            <option value="basic" data-i18n="langBasic">متوسط (IELTS 5.5 - 6.0)</option>
+            <option value="strong" selected data-i18n="langStrong">جيد جدًا (IELTS 6.5 - 7.0+)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-bold text-navy-900 mb-1.5" for="expLevel" data-i18n="lblExp">الخبرة / البحث / التطوع</label>
+          <select id="expLevel" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm">
+            <option value="low" data-i18n="expLow">مبتدئ</option>
+            <option value="medium" selected data-i18n="expMedium">أنشطة طلابية أو تطوع</option>
+            <option value="high" data-i18n="expHigh">أبحاث منشورة أو خبرة مهنية</option>
+          </select>
+        </div>
+        <div class="sm:col-span-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+          <button type="submit" class="px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition cursor-pointer" data-i18n="btnCheck">
+            احسب التقييم المبدئي
+          </button>
+          <div id="checkerResult" class="text-sm font-semibold text-navy-900 bg-gold-400/20 border border-gold-500/40 rounded-xl px-4 py-3 flex-1"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Roadmap & Scam Warning -->
+  <section id="roadmap" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-950 mb-8" data-i18n="roadmapTitle">خارطة التقديم في 5 خطوات</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-10" id="roadmapGrid"></div>
+
+    <div id="safety" class="rounded-2xl border-2 border-amber-400 bg-amber-50 p-6 sm:p-7 flex flex-col sm:flex-row gap-4 items-start">
+      <div class="w-10 h-10 rounded-xl bg-amber-400 text-navy-950 font-extrabold flex items-center justify-center shrink-0 text-lg">!</div>
+      <div>
+        <h3 class="font-extrabold text-navy-950 text-lg" data-i18n="scamTitle">تنبيه مهم ضد الاحتيال في المنح</h3>
+        <p class="text-slate-700 text-sm sm:text-base mt-1 leading-relaxed" data-i18n="scamBody">
+          المنح الحكومية والدولية الموثوقة لا تطلب رسوم "ضمان قبول" أو تحويلات عبر تطبيقات مراسلة. تحقق دائمًا من النطاق الرسمي للجامعة أو السفارة، واحتفظ بنسخ من المواعيد النهائية.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-auto bg-navy-950 text-slate-300 py-8 border-t border-white/10 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p data-i18n="footerNote">مسار (Masar) — دليل إرشادي؛ يُرجى تأكيد الشروط والمواعيد من المصادر الرسمية.</p>
+      <span class="text-slate-400">GitHub Pages Ready</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-start justify-between gap-4">
+        <h3 id="modalTitle" class="text-xl font-extrabold text-navy-950"></h3>
+        <button id="closeModal" type="button" class="text-slate-500 hover:text-navy-950 font-bold text-xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <p id="modalSummary" class="text-slate-700 text-sm leading-relaxed"></p>
+      <div id="modalMeta" class="grid grid-cols-2 gap-3 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200"></div>
+      <div class="flex justify-end gap-3 pt-2">
+        <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold transition"></a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const scholarships = [
+      {
+        id: 'chevening',
+        region: 'europe',
+        degree: 'Master',
+        funding: 'Full',
+        deadlineAr: 'نوفمبر (سنويًا)',
+        deadlineEn: 'November (annual)',
+        titleAr: 'منح تشيفنينغ البريطانية',
+        titleEn: 'Chevening Scholarships',
+        countryAr: 'المملكة المتحدة',
+        countryEn: 'United Kingdom',
+        summaryAr: 'منحة ماجستير ممولة بالكامل لمدة عام واحد للقيادات الواعدة مع تغطية الرسوم والسفر والراتب الشهري.',
+        summaryEn: 'One-year fully funded UK Master’s award covering tuition, travel, and living stipend for emerging leaders.',
+        url: 'https://www.chevening.org/'
+      },
+      {
+        id: 'daad',
+        region: 'europe',
+        degree: 'Master',
+        funding: 'Full',
+        deadlineAr: 'أغسطس – أكتوبر',
+        deadlineEn: 'Aug – Oct',
+        titleAr: 'منح DAAD للدراسات العليا',
+        titleEn: 'DAAD Development-Related Postgraduate Courses',
+        countryAr: 'ألمانيا',
+        countryEn: 'Germany',
+        summaryAr: 'برامج دراسات عليا في الهندسة والصحة العامة والسياسات والعلوم البيئية في جامعات ألمانية.',
+        summaryEn: 'Graduate scholarships in engineering, public health, policy, and environmental studies in Germany.',
+        url: 'https://www.daad.de/'
+      },
+      {
+        id: 'erasmus',
+        region: 'europe',
+        degree: 'Master',
+        funding: 'Full',
+        deadlineAr: 'ديسمبر – يناير',
+        deadlineEn: 'Dec – Jan',
+        titleAr: 'إيراسموس موندوس المشترك',
+        titleEn: 'Erasmus Mundus Joint Masters',
+        countryAr: 'الاتحاد الأوروبي',
+        countryEn: 'European Union',
+        summaryAr: 'الدراسة في أكثر من دولة أوروبية ضمن برنامج مشترك مع منح تنافسية تغطي الرسوم والتنقل.',
+        summaryEn: 'Study across multiple European universities in an integrated joint degree with competitive funding.',
+        url: 'https://www.erasmus-plus.ec.europa.eu/'
+      },
+      {
+        id: 'mext',
+        region: 'asia',
+        degree: 'Bachelor',
+        funding: 'Full',
+        deadlineAr: 'أبريل – يونيو (حسب السفارة)',
+        deadlineEn: 'Apr – Jun (varies by embassy)',
+        titleAr: 'منحة الحكومة اليابانية (MEXT)',
+        titleEn: 'MEXT Scholarship',
+        countryAr: 'اليابان',
+        countryEn: 'Japan',
+        summaryAr: 'تمويل شامل للبكالوريوس والدراسات العليا يشمل الرسوم الدراسية وتذاكر الطيران والبدل الشهري.',
+        summaryEn: 'Comprehensive undergraduate and graduate funding covering tuition, flights, and monthly allowance.',
+        url: 'https://www.studyinjapan.go.jp/'
+      },
+      {
+        id: 'fulbright',
+        region: 'north-america',
+        degree: 'Master',
+        funding: 'Full',
+        deadlineAr: 'مايو – يوليو (حسب البلد)',
+        deadlineEn: 'May – Jul (varies by country)',
+        titleAr: 'برنامج فولبرايت للطلاب',
+        titleEn: 'Fulbright Foreign Student Program',
+        countryAr: 'الولايات المتحدة',
+        countryEn: 'United States',
+        summaryAr: 'منحة للماجستير والدكتوراه في الجامعات الأمريكية تدعم التبادل الأكاديمي والثقافي.',
+        summaryEn: 'Graduate study awards at US universities supporting academic and cultural exchange.',
+        url: 'https://foreign.fulbrightonline.org/'
+      },
+      {
+        id: 'csc',
+        region: 'asia',
+        degree: 'PhD',
+        funding: 'Full',
+        deadlineAr: 'يناير – مارس',
+        deadlineEn: 'Jan – Mar',
+        titleAr: 'منحة الحكومة الصينية (CSC)',
+        titleEn: 'Chinese Government Scholarship (CSC)',
+        countryAr: 'الصين',
+        countryEn: 'China',
+        summaryAr: 'منح للدكتوراه والماجستير في مراكز بحثية وجامعات صينية مع إعفاء دراسي وسكن أو بدل.',
+        summaryEn: 'Master’s and PhD awards at Chinese universities with tuition waivers and housing/stipend support.',
+        url: 'https://www.campuschina.org/'
+      }
+    ];
+
+    const roadmapSteps = [
+      { ar: 'تحديد الهدف واللغة', en: 'Define Degree & Language' },
+      { ar: 'حصر المنح الرسمية', en: 'Shortlist Official Calls' },
+      { ar: 'تجهيز السيرة والخطابات', en: 'Draft CV & SOP/LORs' },
+      { ar: 'التقديم قبل الموعد', en: 'Submit Before Deadline' },
+      { ar: 'المقابلة والتأشيرة', en: 'Interview & Visa Prep' }
+    ];
+
+    const copy = {
+      ar: {
+        langBtn: 'English',
+        brandName: 'مسار | Masar',
+        brandTag: 'بوابتك للمنح والدراسة بالخارج',
+        navScholarships: 'المنح الدراسية',
+        navChecker: 'فاحص الجاهزية',
+        navRoadmap: 'خارطة التقديم',
+        navSafety: 'تنبيه الأمان',
+        heroBadge: 'منصة عربية مجانية لتوجيه الطلاب نحو أفضل المنح الدولية',
+        heroTitle: 'اطرق أبواب الجامعات العالمية بثقة ووضوح',
+        heroSubtitle: 'اكتشف منحًا ممولة بالكامل، قارن متطلبات القبول، اختبر جاهزيتك الأكاديمية، وتجنب وسطاء المنح الوهميين بخطوات منظمة باللغتين العربية والإنجليزية.',
+        ctaExplore: 'استكشف المنح الآن',
+        ctaCheck: 'افحص أهليتك',
+        statPrograms: 'برامج ومنح نموذجية',
+        statFree: 'وصول مجاني للطلاب',
+        statBilingual: 'دعم كامل للاتجاهين',
+        statSteps: 'مراحل واضحة للتقديم',
+        finderTitle: 'مستكشف المنح الدراسية',
+        finderSubtitle: 'ابحث بالاسم أو الدولة، ثم راجع المواعيد والروابط الرسمية قبل التقديم.',
+        searchPh: 'ابحث عن منحة أو دولة...',
+        allRegions: 'كل الوجهات',
+        regionEurope: 'أوروبا',
+        regionNA: 'أمريكا الشمالية',
+        regionAsia: 'آسيا',
+        allDegrees: 'كل المراحل',
+        degBachelor: 'بكالوريوس',
+        degMaster: 'ماجستير',
+        degPhD: 'دكتوراه',
+        allFunding: 'كل أنواع التمويل',
+        fundFull: 'تمويل كامل',
+        fundPartial: 'تمويل جزئي',
+        checkerTitle: 'فاحص الجاهزية والأهلية',
+        checkerSubtitle: 'أدخل بياناتك التقريبية للحصول على تقييم مبدئي وخطة تحسين سريعة.',
+        lblGpa: 'المعدل التراكمي (%)',
+        lblLang: 'مستوى اللغة (IELTS / TOEFL)',
+        lblExp: 'الخبرة / البحث / التطوع',
+        langNone: 'لا يوجد بعد',
+        langBasic: 'متوسط (IELTS 5.5 - 6.0)',
+        langStrong: 'جيد جدًا (IELTS 6.5 - 7.0+)',
+        expLow: 'مبتدئ',
+        expMedium: 'أنشطة طلابية أو تطوع',
+        expHigh: 'أبحاث منشورة أو خبرة مهنية',
+        btnCheck: 'احسب التقييم المبدئي',
+        roadmapTitle: 'خارطة التقديم في 5 خطوات',
+        scamTitle: 'تنبيه مهم ضد الاحتيال في المنح',
+        scamBody: 'المنح الحكومية والدولية الموثوقة لا تطلب رسوم "ضمان قبول" أو تحويلات عبر تطبيقات مراسلة. تحقق دائمًا من النطاق الرسمي للجامعة أو السفارة، واحتفظ بنسخ من المواعيد النهائية.',
+        footerNote: 'مسار (Masar) — دليل إرشادي؛ يُرجى تأكيد الشروط والمواعيد من المصادر الرسمية.',
+        detailsBtn: 'التفاصيل',
+        officialBtn: 'الموقع الرسمي',
+        deadlineLbl: 'الموعد التقريبي',
+        fundingLbl: 'التمويل',
+        degreeLbl: 'المرحلة',
+        countryLbl: 'الوجهة',
+        noResults: 'لا توجد منح مطابقة للفلاتر الحالية.',
+        resultsCount: (n) => `عدد النتائج: ${n}`
+      },
+      en: {
+        langBtn: 'العربية',
+        brandName: 'Masar | مسار',
+        brandTag: 'Scholarships & Study Abroad Guide',
+        navScholarships: 'Scholarships',
+        navChecker: 'Readiness Check',
+        navRoadmap: 'Roadmap',
+        navSafety: 'Scam Alert',
+        heroBadge: 'Free bilingual guidance for Arab students pursuing global degrees',
+        heroTitle: 'Unlock Global Universities With Clarity and Confidence',
+        heroSubtitle: 'Explore fully funded scholarships, compare eligibility criteria, test your readiness, and avoid predatory agents in Arabic and English.',
+        ctaExplore: 'Explore Scholarships',
+        ctaCheck: 'Check Eligibility',
+        statPrograms: 'Starter scholarship tracks',
+        statFree: 'Free for students',
+        statBilingual: 'Full RTL / LTR support',
+        statSteps: 'Clear application stages',
+        finderTitle: 'Scholarship Finder',
+        finderSubtitle: 'Search by program or country, then verify deadlines and requirements on the official portal.',
+        searchPh: 'Search scholarships or countries...',
+        allRegions: 'All regions',
+        regionEurope: 'Europe',
+        regionNA: 'North America',
+        regionAsia: 'Asia',
+        allDegrees: 'All degrees',
+        degBachelor: 'Bachelor',
+        degMaster: 'Master',
+        degPhD: 'PhD',
+        allFunding: 'All funding types',
+        fundFull: 'Full funding',
+        fundPartial: 'Partial funding',
+        checkerTitle: 'Eligibility & Readiness Checker',
+        checkerSubtitle: 'Enter approximate details for a quick readiness signal and next action.',
+        lblGpa: 'GPA / Percentage (%)',
+        lblLang: 'Language Score (IELTS / TOEFL)',
+        lblExp: 'Research, Work, or Volunteering',
+        langNone: 'Not taken yet',
+        langBasic: 'Intermediate (IELTS 5.5 - 6.0)',
+        langStrong: 'Strong (IELTS 6.5 - 7.0+)',
+        expLow: 'Entry level',
+        expMedium: 'Clubs or volunteering',
+        expHigh: 'Publications or work experience',
+        btnCheck: 'Evaluate Readiness',
+        roadmapTitle: '5-Step Application Roadmap',
+        scamTitle: 'Scholarship Scam Warning',
+        scamBody: 'Legitimate government and university scholarships do not charge "guaranteed admission" fees or ask for wire transfers via chat apps. Always verify official domains.',
+        footerNote: 'Masar — Informational guide; always confirm eligibility and deadlines on official portals.',
+        detailsBtn: 'Details',
+        officialBtn: 'Official Portal',
+        deadlineLbl: 'Typical Deadline',
+        fundingLbl: 'Funding',
+        degreeLbl: 'Degree',
+        countryLbl: 'Destination',
+        noResults: 'No scholarships match your current filters.',
+        resultsCount: (n) => `Showing ${n} programs`
+      }
+    };
+
+    let lang = 'ar';
+    const grid = document.getElementById('scholarshipGrid');
+    const searchInput = document.getElementById('searchInput');
+    const regionFilter = document.getElementById('regionFilter');
+    const degreeFilter = document.getElementById('degreeFilter');
+    const fundingFilter = document.getElementById('fundingFilter');
+    const resultsBadge = document.getElementById('resultsBadge');
+    const checkerResult = document.getElementById('checkerResult');
+
+    function renderStaticText() {
+      const t = copy[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langToggle').textContent = t.langBtn;
+      searchInput.placeholder = t.searchPh;
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+
+      document.getElementById('roadmapGrid').innerHTML = roadmapSteps.map((step, idx) => `
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <div class="w-8 h-8 rounded-lg bg-navy-900 text-gold-400 font-extrabold text-sm flex items-center justify-center mb-3">${idx + 1}</div>
+          <div class="font-bold text-navy-950 text-sm sm:text-base">${lang === 'ar' ? step.ar : step.en}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderScholarships() {
+      const t = copy[lang];
+      const q = searchInput.value.trim().toLowerCase();
+      const region = regionFilter.value;
+      const degree = degreeFilter.value;
+      const funding = fundingFilter.value;
+
+      const filtered = scholarships.filter((item) => {
+        const hay = `${item.titleAr} ${item.titleEn} ${item.countryAr} ${item.countryEn} ${item.summaryAr} ${item.summaryEn}`.toLowerCase();
+        return (!q || hay.includes(q)) &&
+          (region === 'all' || item.region === region) &&
+          (degree === 'all' || item.degree === degree) &&
+          (funding === 'all' || item.funding === funding);
+      });
+
+      resultsBadge.textContent = t.resultsCount(filtered.length);
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-500 bg-white rounded-2xl border border-slate-200">${t.noResults}</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((item) => {
+        const title = lang === 'ar' ? item.titleAr : item.titleEn;
+        const country = lang === 'ar' ? item.countryAr : item.countryEn;
+        const summary = lang === 'ar' ? item.summaryAr : item.summaryEn;
+        const deadline = lang === 'ar' ? item.deadlineAr : item.deadlineEn;
+        const degreeLabel = item.degree === 'Bachelor' ? t.degBachelor : item.degree === 'Master' ? t.degMaster : t.degPhD;
+        const fundingLabel = item.funding === 'Full' ? t.fundFull : t.fundPartial;
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2 text-xs font-bold">
+                <span class="px-2.5 py-1 rounded-full bg-navy-900 text-gold-400">${fundingLabel}</span>
+                <span class="text-slate-500">${country} · ${degreeLabel}</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-navy-950">${title}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">${summary}</p>
+            </div>
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
+              <span class="text-xs text-slate-500">${t.deadlineLbl}: <strong class="text-navy-900">${deadline}</strong></span>
+              <button type="button" data-open="${item.id}" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 hover:text-white text-navy-950 text-xs font-bold transition cursor-pointer">
+                ${t.detailsBtn}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function evaluateReadiness() {
+      const gpa = parseFloat(document.getElementById('gpaInput').value) || 0;
+      const langLevel = document.getElementById('langLevel').value;
+      const expLevel = document.getElementById('expLevel').value;
+
+      let score = 0;
+      if (gpa >= 85) score += 40;
+      else if (gpa >= 75) score += 25;
+      else score += 10;
+
+      if (langLevel === 'strong') score += 35;
+      else if (langLevel === 'basic') score += 20;
+
+      if (expLevel === 'high') score += 25;
+      else if (expLevel === 'medium') score += 15;
+      else score += 5;
+
+      if (lang === 'ar') {
+        if (score >= 80) checkerResult.textContent = `جاهزية قوية (${score}/100) — ركّز على صياغة خطاب الدوافع والتواصل مع المشرفين مبكرًا.`;
+        else if (score >= 55) checkerResult.textContent = `جاهزية متوسطة (${score}/100) — تحسين شهادة اللغة أو إضافة مشروع بحثي سيرفع فرصك بشكل ملحوظ.`;
+        else checkerResult.textContent = `مرحلة تأسيس (${score}/100) — ابدأ بخطة 6 أشهر للغة والأنشطة قبل الدورات الكبرى.`;
+      } else {
+        if (score >= 80) checkerResult.textContent = `Strong readiness (${score}/100) — focus on a tailored SOP, strong LORs, and early outreach.`;
+        else if (score >= 55) checkerResult.textContent = `Moderate readiness (${score}/100) — boosting language scores or research output will widen options.`;
+        else checkerResult.textContent = `Foundation stage (${score}/100) — build a 6-month language and portfolio plan first.`;
+      }
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      renderStaticText();
+      renderScholarships();
+      evaluateReadiness();
+    });
+
+    [searchInput, regionFilter, degreeFilter, fundingFilter].forEach((el) => {
+      el.addEventListener('input', renderScholarships);
+      el.addEventListener('change', renderScholarships);
+    });
+
+    document.getElementById('checkerForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      evaluateReadiness();
+    });
+
+    const modal = document.getElementById('detailModal');
+    grid.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-open]');
+      if (!btn) return;
+      const item = scholarships.find((s) => s.id === btn.getAttribute('data-open'));
+      if (!item) return;
+      const t = copy[lang];
+
+      document.getElementById('modalTitle').textContent = lang === 'ar' ? item.titleAr : item.titleEn;
+      document.getElementById('modalSummary').textContent = lang === 'ar' ? item.summaryAr : item.summaryEn;
+      document.getElementById('modalMeta').innerHTML = `
+        <div><span class="text-slate-500 block">${t.countryLbl}</span><strong class="text-navy-950">${lang === 'ar' ? item.countryAr : item.countryEn}</strong></div>
+        <div><span class="text-slate-500 block">${t.deadlineLbl}</span><strong class="text-navy-950">${lang === 'ar' ? item.deadlineAr : item.deadlineEn}</strong></div>
+        <div><span class="text-slate-500 block">${t.degreeLbl}</span><strong class="text-navy-950">${item.degree}</strong></div>
+        <div><span class="text-slate-500 block">${t.fundingLbl}</span><strong class="text-navy-950">${item.funding}</strong></div>
+      `;
+      const link = document.getElementById('modalLink');
+      link.textContent = t.officialBtn;
+      link.href = item.url;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+
+    function closeDetailModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('closeModal').addEventListener('click', closeDetailModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeDetailModal();
+    });
+
+    renderStaticText();
+    renderScholarships();
+    evaluateReadiness();
+  </script>
+</body>
+</html>
